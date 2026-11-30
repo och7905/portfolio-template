@@ -15,8 +15,8 @@
 │   ├── styles.css         # 색상, 글꼴, 여백, 반응형·다크모드 디자인
 │   ├── script.js          # 다크/라이트 모드 전환(새로고침 유지), 모바일 메뉴, 부드러운 스크롤
 │   └── .nojekyll          # GitHub Pages가 파일을 변환하지 않고 그대로 띄우도록 하는 빈 설정 파일
-├── .agent/skills/         # Google Antigravity가 읽는 디자인·품질 규칙 (impeccable, hallmark)
-├── .agents/               # Antigravity 자동 점검 훅 설정
+├── .agent/skills/         # AI 코딩 에이전트가 읽는 디자인·품질 규칙 (impeccable, hallmark)
+├── .agents/               # AI 에이전트 자동 점검 훅 설정
 ├── .impeccable/           # 프로젝트 기본 빌드 설정
 └── PRODUCT.md             # 포트폴리오의 목적, 대상 방문자, 지켜야 할 원칙이 정리된 기준 문서
 ```
