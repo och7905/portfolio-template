@@ -1,0 +1,2 @@
+# Impeccable 런타임 훅 캐시 (개인 경로 및 세션 정보 제외)
+.impeccable/hook.cache.json
