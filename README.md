@@ -12,9 +12,10 @@
 - **학내 인프라 활용:** SW중심대학사업단 서포터즈 활동 연계를 통해 융합과학관 내 디지털 사이니지(키오스크·전광판) 공식 홍보 송출
 - **온라인 타겟 바이럴:** 교내 커뮤니티(에브리타임) 및 학과·동아리 주요 오픈채팅방 집중 홍보로 참가자 모집 달성
 
-<<p align="center">
+<p align="center">
   <img src="https://github.com/user-attachments/assets/2101bc85-f0cb-4aca-b151-1e7721d97f53" width="360" alt="GDGoC 대전대학교 Collect & Create 오픈 세션 포스터" />
 </p>
+
 ---
 ## 1. 폴더 구조 안내
 
