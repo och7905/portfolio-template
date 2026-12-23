@@ -2,6 +2,8 @@
 
 대학생과 취업준비생이 별도의 프로그램 설치나 복잡한 빌드 과정 없이, **내 정보만 채워 넣어 바로 GitHub Pages로 무료 배포할 수 있는 개인 포트폴리오 템플릿**입니다.
 
+<img width="440" alt="Portfolio Template" src="docs/02_gdgoc_portfolio_4color_animated.gif" />
+
 선호하는 AI 코딩 에이전트(OpenCode, Antigravity, Cursor 등)에게 내 정보를 한 번에 맡겨 자동으로 채울 수도 있고, 코딩을 몰라도 파일을 직접 열어 한글 안내 주석만 보고 손쉽게 고칠 수 있습니다.
 
 ---
