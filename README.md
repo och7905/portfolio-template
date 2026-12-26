@@ -152,3 +152,11 @@ AI 없이 **메모장(Windows)**, **텍스트 편집기(macOS)** 또는 **VS Cod
    - **Source:** `Deploy from a branch` 선택
    - **Branch:** `main` (기본 브랜치) 선택 후, 오른쪽 폴더 드롭다운을 **`/docs`** 로 변경
 4. **`Save`** 버튼을 누르고 1~2분 정도 기다린 뒤 페이지를 새로고침하면 상단에 `Your site is live at https://<내아이디>.github.io/<저장소이름>/` 주소가 나타납니다. 해당 주소를 이력서나 프로필에 첨부해 바로 공유할 수 있습니다.
+
+---
+
+## 5. 라이선스
+
+이 프로젝트는 [MIT License](LICENSE)에 따라 배포됩니다. 저작권 및 라이선스 고지를 유지하는 조건으로 자유롭게 복사, 수정, 배포 및 개인 포트폴리오 제작에 활용할 수 있습니다.
+
+- 포함된 서드파티 에이전트 스킬(`.agent/skills/hallmark`)은 별도의 [MIT License](.agent/skills/hallmark/LICENSE)를 따릅니다.
